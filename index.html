@@ -73,4 +73,8 @@ function updateBar(){let n=selected.size;document.getElementById("headCount").te
 function openCompare(){if(!selected.size){alert("Select at least one product to compare.");return}let a=products.filter(p=>selected.has(p.id));let storesAll=[...new Set(a.flatMap(p=>p.offers.map(o=>o[0])))];let rows=[["Category",p=>p.category],["Brand",p=>p.brand],["Key details",p=>p.spec],...storesAll.map(s=>[s,p=>{let o=p.offers.find(x=>x[0]===s);return o?"₹"+o[1].toLocaleString("en-IN"):"—"}])];document.getElementById("comparison").innerHTML=`<table class="compare-table"><thead><tr><th>Feature / store</th>${a.map(p=>`<th>${p.name}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr><th>${r[0]}</th>${a.map(p=>`<td>${r[1](p)}</td>`).join("")}</tr>`).join("")}</tbody></table><p style="font-size:.8rem;color:#667085">All prices are sample values for interface demonstration. They are not verified, current or purchasable offers.</p>`;document.getElementById("modal").classList.add("show")}
 function closeCompare(){document.getElementById("modal").classList.remove("show")}
 document.getElementById("year").textContent=new Date().getFullYear();renderCats();render();
-</script></body></html>
+</script>Affiliate Disclosure
+
+SmartCart India participates in affiliate marketing programmes. We may earn commissions from qualifying purchases made through links on this website, at no additional cost to you.
+
+As an Amazon Associate I earn from qualifying purchases.</body></html>
