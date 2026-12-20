@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smartcartindia.github.io/smartcartindia/sitemap.xml
