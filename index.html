@@ -59,9 +59,9 @@ const products=[
 {id:11,name:"Air Fryer 4.5L",category:"Home",brand:"Generic",price:4999,icon:"🍳",spec:"4.5 litre · Digital controls",offers:[["Amazon",5299],["Flipkart",4999],["Brand Store",5499]],tag:"Home essential"},
 {id:12,name:"Mixer Grinder 750W",category:"Home",brand:"Generic",price:2799,icon:"🥣",spec:"750W · 3 jars",offers:[["Amazon",2899],["Flipkart",2799],["Brand Store",2999]],tag:"Value pick"},
 {id:13,name:"Vitamin C Face Serum",category:"Beauty",brand:"Generic",price:349,icon:"🧴",spec:"Skincare · 30 ml",offers:[["Amazon",399],["Flipkart",379],["Myntra",349]],tag:"Beauty"},
-{id:14,name:"Travel Backpack 30L",category:"Accessories",brand:"Generic",price:999,icon:"🎒",spec:"30 litre · Everyday travel",offers:[["Amazon",1099],["Flipkart",999],["Meesho",1049]],tag:"Travel"}
+{id:14,name:"Travel Backpack 30L",category:"Accessories",brand:"Generic",price:999,icon:"🎒",spec:"30 litre · Everyday travel",offers:[["Amazon",1099],["Flipkart",999],["Meesho",1049]],tag:"Travel"},
+{id:15,name:"Samsung Galaxy A17 5G",category:"Mobiles",brand:"Samsung",price:null,icon:"📱",spec:"5G · Super AMOLED 90Hz · 50MP OIS · 5000mAh",offers:[],tag:"Budget"}
 ];
-{id:15,name:"Samsung Galaxy A17 5G",category:"Mobiles",brand:"Samsung",price:null,icon:"📱",spec:"5G · Super AMOLED 90Hz · 50MP OIS · 5000mAh",offers:[],tag:"Budget"} 
 let category="All",selected=new Set(),query="";
 const categories=["All","Mobiles","Laptops","Audio","Fashion","Footwear","Home","Beauty","Accessories"];
 function renderCats(){document.getElementById("categories").innerHTML=categories.map(c=>`<button class="cat ${category===c?'active':''}" onclick="setCategory('${c}')">${c==="All"?"✦ All products":c}</button>`).join("")}
